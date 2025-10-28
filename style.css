@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.navHead{
+    background-color: #002A28;
+
+    
+}
+
+.nav-link{
+    padding: 10px;
+
+}
+
+
+
+.navHead2{
+    background-color: #7c9494;
+    height: 120px;
+}
+
+.navBtn{
+    background-color: white;
+}
+
+.navDrop{
+    color: white;
+}
+
+.navDrop:hover{
+    color: rgb(255, 0, 0);
+}
+
+.navSecond{
+    display: flex;
+    flex-direction: row;
+   
+    
+}
+
+.navSecond1{
+
+    padding-right: 150px;
+
+}
+
+.navSecond li{
+    padding: 5px;
+}
+
+.navPadding li{
+      padding: 5px;
+}
+
+@media screen and (max-width: 992px) {
+  .navSecond{
+    display: flex;
+    flex-direction: column;
+    
+}
+}
+
+
+
+
+.sec3{
+    background-color:#002A28 ;
+}
+
+.sec3Nav{
+    display: flex;
+    justify-content: space-between;
+}
+
+.sec3Nav li a{
+    color: rgb(255, 255, 255);
+}
+
+.dropdown-menu li a{
+    color: black;
+}
+.mainBody{
+    height: 1500px;
+}
+
+ .last{
+    background-color: #002A28;
+    color: rgb(255, 0, 0);
+   }
+   
+  .nav-link:hover{
+    background-color: white;
+    color: black;
+  }
+  .imgicon{
+    margin: 0;
+  }
+  .col-md-5 .container{
+    padding-left: 0;
+    font-weight: lighter;
+  } 
+
+  .nav-link{
+    color: rgb(255, 255, 255);
+  }
+
+  .sideNav{
+    color: black;
+  }
